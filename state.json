@@ -2136,6 +2136,21 @@
    "mediaId": "18458955514126220",
    "permalink": "https://www.instagram.com/reel/DgfGBesoR2G/",
    "posted": "2026-12-03T12:09:29.081Z"
+  },
+  {
+   "date": "2026-12-03",
+   "sel": [
+    "tr",
+    "eg"
+   ],
+   "mode": "lines",
+   "seed": 596657,
+   "video": "2026-12-03-turkey-egypt-596657.mp4",
+   "winner": "tr",
+   "slot": "2026-12-03T18",
+   "mediaId": "18061630769807413",
+   "permalink": "https://www.instagram.com/reel/DgfTwOyNPqy/",
+   "posted": "2026-12-03T14:08:59.910Z"
   }
  ],
  "tournament": {
@@ -2161,7 +2176,7 @@
    [
     "bg",
     "ir",
-    null,
+    "tr",
     null
    ],
    [
@@ -2174,7 +2189,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 1
+   "m": 2
   }
  },
  "lastRefresh": null
