@@ -2121,6 +2121,21 @@
    "mediaId": "18478423390139677",
    "permalink": "https://www.instagram.com/reel/DgeqjRUgmlV/",
    "posted": "2026-12-03T08:08:58.387Z"
+  },
+  {
+   "date": "2026-12-03",
+   "sel": [
+    "sa",
+    "ir"
+   ],
+   "mode": "lines",
+   "seed": 644568,
+   "video": "2026-12-03-saudi-iran-644568.mp4",
+   "winner": "ir",
+   "slot": "2026-12-03T16",
+   "mediaId": "18458955514126220",
+   "permalink": "https://www.instagram.com/reel/DgfGBesoR2G/",
+   "posted": "2026-12-03T12:09:29.081Z"
   }
  ],
  "tournament": {
@@ -2145,7 +2160,7 @@
   "W": [
    [
     "bg",
-    null,
+    "ir",
     null,
     null
    ],
@@ -2159,7 +2174,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
