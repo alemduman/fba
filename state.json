@@ -2106,6 +2106,21 @@
    "mediaId": "17957397312300511",
    "permalink": "https://www.instagram.com/reel/Dgc8sdZSTzr/",
    "posted": "2026-12-02T16:09:06.451Z"
+  },
+  {
+   "date": "2026-12-03",
+   "sel": [
+    "bg",
+    "ro"
+   ],
+   "mode": "lines",
+   "seed": 827441,
+   "video": "2026-12-03-bulgaria-romania-827441.mp4",
+   "winner": "bg",
+   "slot": "2026-12-03T12",
+   "mediaId": "18478423390139677",
+   "permalink": "https://www.instagram.com/reel/DgeqjRUgmlV/",
+   "posted": "2026-12-03T08:08:58.387Z"
   }
  ],
  "tournament": {
@@ -2113,37 +2128,37 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "done",
+  "phase": "live",
   "size": 8,
   "ids": [
-   "se",
-   "dk",
-   "ng",
-   "gh",
-   "de",
-   "fr",
-   "nz",
-   "au"
+   "bg",
+   "ro",
+   "sa",
+   "ir",
+   "tr",
+   "eg",
+   "gb",
+   "fr"
   ],
   "name": "WORLD FLAG CUP",
-  "date": "2026-11-26",
+  "date": "2026-12-03",
   "W": [
    [
-    "dk",
-    "gh",
-    "fr",
-    "au"
+    "bg",
+    null,
+    null,
+    null
    ],
    [
-    "dk",
-    "fr"
+    null,
+    null
    ],
    [
-    "dk"
+    null
    ]
   ],
   "cur": {
-   "r": 2,
+   "r": 0,
    "m": 0
   }
  },
