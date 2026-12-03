@@ -2151,6 +2151,21 @@
    "mediaId": "18061630769807413",
    "permalink": "https://www.instagram.com/reel/DgfTwOyNPqy/",
    "posted": "2026-12-03T14:08:59.910Z"
+  },
+  {
+   "date": "2026-12-03",
+   "sel": [
+    "gb",
+    "fr"
+   ],
+   "mode": "lines",
+   "seed": 508771,
+   "video": "2026-12-03-uk-france-508771.mp4",
+   "winner": "fr",
+   "slot": "2026-12-03T20",
+   "mediaId": "18384600244214290",
+   "permalink": "https://www.instagram.com/reel/DgfheP4BSvt/",
+   "posted": "2026-12-03T16:08:51.352Z"
   }
  ],
  "tournament": {
@@ -2177,7 +2192,7 @@
     "bg",
     "ir",
     "tr",
-    null
+    "fr"
    ],
    [
     null,
@@ -2189,7 +2204,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 2
+   "m": 3
   }
  },
  "lastRefresh": null
