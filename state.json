@@ -2196,6 +2196,21 @@
    "mediaId": "18158446579535699",
    "permalink": "https://www.instagram.com/reel/Dghq1TaKNL4/",
    "posted": "2026-12-04T12:09:32.543Z"
+  },
+  {
+   "date": "2026-12-04",
+   "sel": [
+    "bg",
+    "fr"
+   ],
+   "mode": "lines",
+   "seed": 185346,
+   "video": "2026-12-04-bulgaria-france-185346.mp4",
+   "winner": "bg",
+   "slot": "2026-12-04T18",
+   "mediaId": "17979661137170613",
+   "permalink": "https://www.instagram.com/reel/Dgh4j_PyUso/",
+   "posted": "2026-12-04T14:09:04.469Z"
   }
  ],
  "tournament": {
@@ -2203,7 +2218,7 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "live",
+  "phase": "done",
   "size": 8,
   "ids": [
    "bg",
@@ -2229,12 +2244,12 @@
     "fr"
    ],
    [
-    null
+    "bg"
    ]
   ],
   "cur": {
-   "r": 1,
-   "m": 1
+   "r": 2,
+   "m": 0
   }
  },
  "lastRefresh": null
