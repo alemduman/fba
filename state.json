@@ -2181,6 +2181,21 @@
    "mediaId": "18142546366642660",
    "permalink": "https://www.instagram.com/reel/DghNekvSlKi/",
    "posted": "2026-12-04T07:52:37.746Z"
+  },
+  {
+   "date": "2026-12-04",
+   "sel": [
+    "tr",
+    "fr"
+   ],
+   "mode": "lines",
+   "seed": 870041,
+   "video": "2026-12-04-turkey-france-870041.mp4",
+   "winner": "fr",
+   "slot": "2026-12-04T16",
+   "mediaId": "18158446579535699",
+   "permalink": "https://www.instagram.com/reel/Dghq1TaKNL4/",
+   "posted": "2026-12-04T12:09:32.543Z"
   }
  ],
  "tournament": {
@@ -2211,7 +2226,7 @@
    ],
    [
     "bg",
-    null
+    "fr"
    ],
    [
     null
@@ -2219,7 +2234,7 @@
   ],
   "cur": {
    "r": 1,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
