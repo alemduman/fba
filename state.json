@@ -2339,6 +2339,22 @@
    "mediaId": "18077534090767483",
    "permalink": "https://www.instagram.com/reel/DgnCI31s7Ds/",
    "posted": "2026-12-06T14:09:01.544Z"
+  },
+  {
+   "date": "2026-12-06",
+   "sel": [
+    "ru",
+    "fr",
+    "gb"
+   ],
+   "mode": "lines",
+   "seed": 512969,
+   "video": "2026-12-06-russia-france-uk-512969.mp4",
+   "winner": "fr",
+   "slot": "2026-12-06T20",
+   "mediaId": "18350775601251661",
+   "permalink": "https://www.instagram.com/reel/DgnP5F5uRaL/",
+   "posted": "2026-12-06T16:09:15.681Z"
   }
  ],
  "tournament": {
