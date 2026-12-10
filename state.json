@@ -2561,6 +2561,21 @@
    "mediaId": "18120737045012835",
    "permalink": "https://www.instagram.com/reel/DgxHsgsueOI/",
    "posted": "2026-12-10T12:10:02.838Z"
+  },
+  {
+   "date": "2026-12-10",
+   "sel": [
+    "cn",
+    "in"
+   ],
+   "mode": "lines",
+   "seed": 967511,
+   "video": "2026-12-10-china-india-967511.mp4",
+   "winner": "cn",
+   "slot": "2026-12-10T18",
+   "mediaId": "18226025872345648",
+   "permalink": "https://www.instagram.com/reel/DgxVTQLxyGz/",
+   "posted": "2026-12-10T14:09:24.611Z"
   }
  ],
  "tournament": {
@@ -2586,7 +2601,7 @@
    [
     "kr",
     "hu",
-    null,
+    "cn",
     null
    ],
    [
@@ -2599,7 +2614,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 1
+   "m": 2
   }
  },
  "lastRefresh": null
