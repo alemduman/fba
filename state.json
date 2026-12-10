@@ -2576,6 +2576,21 @@
    "mediaId": "18226025872345648",
    "permalink": "https://www.instagram.com/reel/DgxVTQLxyGz/",
    "posted": "2026-12-10T14:09:24.611Z"
+  },
+  {
+   "date": "2026-12-10",
+   "sel": [
+    "gb",
+    "de"
+   ],
+   "mode": "lines",
+   "seed": 309162,
+   "video": "2026-12-10-uk-germany-309162.mp4",
+   "winner": "de",
+   "slot": "2026-12-10T20",
+   "mediaId": "18429648988154334",
+   "permalink": "https://www.instagram.com/reel/DgxjCIdK75U/",
+   "posted": "2026-12-10T16:08:48.603Z"
   }
  ],
  "tournament": {
@@ -2602,7 +2617,7 @@
     "kr",
     "hu",
     "cn",
-    null
+    "de"
    ],
    [
     null,
@@ -2614,7 +2629,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 2
+   "m": 3
   }
  },
  "lastRefresh": null
