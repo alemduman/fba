@@ -2546,6 +2546,21 @@
    "mediaId": "18024367283736168",
    "permalink": "https://www.instagram.com/reel/DgwsF4ZRUxn/",
    "posted": "2026-12-10T08:08:50.092Z"
+  },
+  {
+   "date": "2026-12-10",
+   "sel": [
+    "ro",
+    "hu"
+   ],
+   "mode": "lines",
+   "seed": 26325,
+   "video": "2026-12-10-romania-hungary-26325.mp4",
+   "winner": "hu",
+   "slot": "2026-12-10T16",
+   "mediaId": "18120737045012835",
+   "permalink": "https://www.instagram.com/reel/DgxHsgsueOI/",
+   "posted": "2026-12-10T12:10:02.838Z"
   }
  ],
  "tournament": {
@@ -2570,7 +2585,7 @@
   "W": [
    [
     "kr",
-    null,
+    "hu",
     null,
     null
    ],
@@ -2584,7 +2599,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
