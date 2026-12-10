@@ -2531,6 +2531,21 @@
    "mediaId": "18143886061712087",
    "permalink": "https://www.instagram.com/reel/Dgu-Q3StMWW/",
    "posted": "2026-12-09T16:09:02.566Z"
+  },
+  {
+   "date": "2026-12-10",
+   "sel": [
+    "jp",
+    "kr"
+   ],
+   "mode": "lines",
+   "seed": 863356,
+   "video": "2026-12-10-japan-south-korea-863356.mp4",
+   "winner": "kr",
+   "slot": "2026-12-10T12",
+   "mediaId": "18024367283736168",
+   "permalink": "https://www.instagram.com/reel/DgwsF4ZRUxn/",
+   "posted": "2026-12-10T08:08:50.092Z"
   }
  ],
  "tournament": {
@@ -2538,37 +2553,37 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "done",
+  "phase": "live",
   "size": 8,
   "ids": [
-   "bg",
+   "jp",
+   "kr",
    "ro",
-   "sa",
-   "ir",
-   "tr",
-   "eg",
+   "hu",
+   "cn",
+   "in",
    "gb",
-   "fr"
+   "de"
   ],
   "name": "WORLD FLAG CUP",
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "W": [
    [
-    "bg",
-    "ir",
-    "tr",
-    "fr"
+    "kr",
+    null,
+    null,
+    null
    ],
    [
-    "bg",
-    "fr"
+    null,
+    null
    ],
    [
-    "bg"
+    null
    ]
   ],
   "cur": {
-   "r": 2,
+   "r": 0,
    "m": 0
   }
  },
