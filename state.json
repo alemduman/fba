@@ -2591,6 +2591,21 @@
    "mediaId": "18429648988154334",
    "permalink": "https://www.instagram.com/reel/DgxjCIdK75U/",
    "posted": "2026-12-10T16:08:48.603Z"
+  },
+  {
+   "date": "2026-12-11",
+   "sel": [
+    "kr",
+    "hu"
+   ],
+   "mode": "lines",
+   "seed": 377519,
+   "video": "2026-12-11-south-korea-hungary-377519.mp4",
+   "winner": "kr",
+   "slot": "2026-12-11T12",
+   "mediaId": "17986950639136832",
+   "permalink": "https://www.instagram.com/reel/DgzQ66Gp4M6/",
+   "posted": "2026-12-11T08:09:06.759Z"
   }
  ],
  "tournament": {
@@ -2620,7 +2635,7 @@
     "de"
    ],
    [
-    null,
+    "kr",
     null
    ],
    [
@@ -2628,8 +2643,8 @@
    ]
   ],
   "cur": {
-   "r": 0,
-   "m": 3
+   "r": 1,
+   "m": 0
   }
  },
  "lastRefresh": null
