@@ -2621,6 +2621,21 @@
    "mediaId": "17964178092259064",
    "permalink": "https://www.instagram.com/reel/DgzscqCCJYp/",
    "posted": "2026-12-11T12:09:56.207Z"
+  },
+  {
+   "date": "2026-12-11",
+   "sel": [
+    "kr",
+    "cn"
+   ],
+   "mode": "lines",
+   "seed": 445988,
+   "video": "2026-12-11-south-korea-china-445988.mp4",
+   "winner": "cn",
+   "slot": "2026-12-11T18",
+   "mediaId": "18224665246353604",
+   "permalink": "https://www.instagram.com/reel/Dgz6M0BAljM/",
+   "posted": "2026-12-11T14:09:45.301Z"
   }
  ],
  "tournament": {
@@ -2628,7 +2643,7 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "live",
+  "phase": "done",
   "size": 8,
   "ids": [
    "jp",
@@ -2654,12 +2669,12 @@
     "cn"
    ],
    [
-    null
+    "cn"
    ]
   ],
   "cur": {
-   "r": 1,
-   "m": 1
+   "r": 2,
+   "m": 0
   }
  },
  "lastRefresh": null
