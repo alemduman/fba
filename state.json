@@ -2812,6 +2812,21 @@
    "mediaId": "18118190084179204",
    "permalink": "https://www.instagram.com/reel/Dg7avxWu6vP/",
    "posted": "2026-12-14T12:08:49.448Z"
+  },
+  {
+   "date": "2026-12-14",
+   "sel": [
+    "jp",
+    "cn",
+    "kr"
+   ],
+   "mode": "lines",
+   "seed": 760240,
+   "video": "2026-12-14-japan-china-south-korea-760240.mp4",
+   "winner": "cn",
+   "slot": "2026-12-14T18",
+   "mediaId": "18099276212357845",
+   "posted": "2026-12-14T14:10:08.590Z"
   }
  ],
  "tournament": {
