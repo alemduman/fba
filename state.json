@@ -2971,6 +2971,21 @@
    "mediaId": "18032751671696341",
    "permalink": "https://www.instagram.com/reel/DhA_50FhUML/",
    "posted": "2026-12-16T16:10:03.960Z"
+  },
+  {
+   "date": "2026-12-17",
+   "sel": [
+    "ru",
+    "ua"
+   ],
+   "mode": "lines",
+   "seed": 778997,
+   "video": "2026-12-17-russia-ukraine-778997.mp4",
+   "winner": "ua",
+   "slot": "2026-12-17T12",
+   "mediaId": "18088393535543470",
+   "permalink": "https://www.instagram.com/reel/DhCts7uBg9F/",
+   "posted": "2026-12-17T08:09:42.280Z"
   }
  ],
  "tournament": {
@@ -2978,37 +2993,37 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "done",
+  "phase": "live",
   "size": 8,
   "ids": [
-   "jp",
-   "kr",
-   "ro",
-   "hu",
-   "cn",
-   "in",
-   "gb",
-   "de"
+   "ru",
+   "ua",
+   "uz",
+   "kz",
+   "gr",
+   "tr",
+   "uy",
+   "ar"
   ],
   "name": "WORLD FLAG CUP",
-  "date": "2026-12-10",
+  "date": "2026-12-17",
   "W": [
    [
-    "kr",
-    "hu",
-    "cn",
-    "de"
+    "ua",
+    null,
+    null,
+    null
    ],
    [
-    "kr",
-    "cn"
+    null,
+    null
    ],
    [
-    "cn"
+    null
    ]
   ],
   "cur": {
-   "r": 2,
+   "r": 0,
    "m": 0
   }
  },
