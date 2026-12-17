@@ -3016,6 +3016,21 @@
    "mediaId": "18102122762550411",
    "permalink": "https://www.instagram.com/reel/DhDW29eISIa/",
    "posted": "2026-12-17T14:11:18.484Z"
+  },
+  {
+   "date": "2026-12-17",
+   "sel": [
+    "uy",
+    "ar"
+   ],
+   "mode": "lines",
+   "seed": 478106,
+   "video": "2026-12-17-uruguay-argentina-478106.mp4",
+   "winner": "ar",
+   "slot": "2026-12-17T20",
+   "mediaId": "17873526249659977",
+   "permalink": "https://www.instagram.com/reel/DhDklQzHxn8/",
+   "posted": "2026-12-17T16:09:14.005Z"
   }
  ],
  "tournament": {
@@ -3042,7 +3057,7 @@
     "ua",
     "uz",
     "tr",
-    null
+    "ar"
    ],
    [
     null,
@@ -3054,7 +3069,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 2
+   "m": 3
   }
  },
  "lastRefresh": null
