@@ -2986,6 +2986,21 @@
    "mediaId": "18088393535543470",
    "permalink": "https://www.instagram.com/reel/DhCts7uBg9F/",
    "posted": "2026-12-17T08:09:42.280Z"
+  },
+  {
+   "date": "2026-12-17",
+   "sel": [
+    "uz",
+    "kz"
+   ],
+   "mode": "lines",
+   "seed": 980303,
+   "video": "2026-12-17-uzbekistan-kazakhstan-980303.mp4",
+   "winner": "uz",
+   "slot": "2026-12-17T16",
+   "mediaId": "18045350954839178",
+   "permalink": "https://www.instagram.com/reel/DhDJJ3SIbSj/",
+   "posted": "2026-12-17T12:09:31.630Z"
   }
  ],
  "tournament": {
@@ -3010,7 +3025,7 @@
   "W": [
    [
     "ua",
-    null,
+    "uz",
     null,
     null
    ],
@@ -3024,7 +3039,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
