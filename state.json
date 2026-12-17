@@ -3001,6 +3001,21 @@
    "mediaId": "18045350954839178",
    "permalink": "https://www.instagram.com/reel/DhDJJ3SIbSj/",
    "posted": "2026-12-17T12:09:31.630Z"
+  },
+  {
+   "date": "2026-12-17",
+   "sel": [
+    "gr",
+    "tr"
+   ],
+   "mode": "lines",
+   "seed": 186382,
+   "video": "2026-12-17-greece-turkey-186382.mp4",
+   "winner": "tr",
+   "slot": "2026-12-17T18",
+   "mediaId": "18102122762550411",
+   "permalink": "https://www.instagram.com/reel/DhDW29eISIa/",
+   "posted": "2026-12-17T14:11:18.484Z"
   }
  ],
  "tournament": {
@@ -3026,7 +3041,7 @@
    [
     "ua",
     "uz",
-    null,
+    "tr",
     null
    ],
    [
@@ -3039,7 +3054,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 1
+   "m": 2
   }
  },
  "lastRefresh": null
