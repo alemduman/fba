@@ -3046,6 +3046,21 @@
    "mediaId": "18877127722030741",
    "permalink": "https://www.instagram.com/reel/DhFSfMrp9Wq/",
    "posted": "2026-12-18T08:09:04.784Z"
+  },
+  {
+   "date": "2026-12-18",
+   "sel": [
+    "tr",
+    "ar"
+   ],
+   "mode": "lines",
+   "seed": 324795,
+   "video": "2026-12-18-turkey-argentina-324795.mp4",
+   "winner": "ar",
+   "slot": "2026-12-18T16",
+   "mediaId": "17920446090518222",
+   "permalink": "https://www.instagram.com/reel/DhFt7e0BGAp/",
+   "posted": "2026-12-18T12:09:12.100Z"
   }
  ],
  "tournament": {
@@ -3076,7 +3091,7 @@
    ],
    [
     "ua",
-    null
+    "ar"
    ],
    [
     null
@@ -3084,7 +3099,7 @@
   ],
   "cur": {
    "r": 1,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
