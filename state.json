@@ -3031,6 +3031,21 @@
    "mediaId": "17873526249659977",
    "permalink": "https://www.instagram.com/reel/DhDklQzHxn8/",
    "posted": "2026-12-17T16:09:14.005Z"
+  },
+  {
+   "date": "2026-12-18",
+   "sel": [
+    "ua",
+    "uz"
+   ],
+   "mode": "lines",
+   "seed": 460366,
+   "video": "2026-12-18-ukraine-uzbekistan-460366.mp4",
+   "winner": "ua",
+   "slot": "2026-12-18T12",
+   "mediaId": "18877127722030741",
+   "permalink": "https://www.instagram.com/reel/DhFSfMrp9Wq/",
+   "posted": "2026-12-18T08:09:04.784Z"
   }
  ],
  "tournament": {
@@ -3060,7 +3075,7 @@
     "ar"
    ],
    [
-    null,
+    "ua",
     null
    ],
    [
@@ -3068,8 +3083,8 @@
    ]
   ],
   "cur": {
-   "r": 0,
-   "m": 3
+   "r": 1,
+   "m": 0
   }
  },
  "lastRefresh": null
