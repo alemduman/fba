@@ -3061,6 +3061,21 @@
    "mediaId": "17920446090518222",
    "permalink": "https://www.instagram.com/reel/DhFt7e0BGAp/",
    "posted": "2026-12-18T12:09:12.100Z"
+  },
+  {
+   "date": "2026-12-18",
+   "sel": [
+    "ua",
+    "ar"
+   ],
+   "mode": "lines",
+   "seed": 480544,
+   "video": "2026-12-18-ukraine-argentina-480544.mp4",
+   "winner": "ua",
+   "slot": "2026-12-18T18",
+   "mediaId": "18006965324993501",
+   "permalink": "https://www.instagram.com/reel/DhF7qT5wIbB/",
+   "posted": "2026-12-18T14:09:25.871Z"
   }
  ],
  "tournament": {
@@ -3068,7 +3083,7 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "live",
+  "phase": "done",
   "size": 8,
   "ids": [
    "ru",
@@ -3094,12 +3109,12 @@
     "ar"
    ],
    [
-    null
+    "ua"
    ]
   ],
   "cur": {
-   "r": 1,
-   "m": 1
+   "r": 2,
+   "m": 0
   }
  },
  "lastRefresh": null
