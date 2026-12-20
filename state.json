@@ -1,21 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-10-31",
-   "sel": [
-    "mt",
-    "cy",
-    "cu"
-   ],
-   "mode": "lines",
-   "seed": 138498,
-   "video": "2026-10-31-malta-cyprus-cuba-138498.mp4",
-   "slot": "2026-10-31T22",
-   "mediaId": "18111001373187182",
-   "permalink": "https://www.instagram.com/reel/DfKxDG-j36h/",
-   "posted": "2026-10-31T18:09:33.836Z"
-  },
-  {
    "date": "2026-11-01",
    "sel": [
     "hr",
@@ -3114,6 +3099,22 @@
    "mediaId": "18119608409114386",
    "permalink": "https://www.instagram.com/reel/DhK3g32hX6M/",
    "posted": "2026-12-20T12:08:49.013Z"
+  },
+  {
+   "date": "2026-12-20",
+   "sel": [
+    "sn",
+    "eg",
+    "ma"
+   ],
+   "mode": "lines",
+   "seed": 608501,
+   "video": "2026-12-20-senegal-egypt-morocco-608501.mp4",
+   "winner": "ma",
+   "slot": "2026-12-20T18",
+   "mediaId": "18000296432843770",
+   "permalink": "https://www.instagram.com/reel/DhLFPbROFfk/",
+   "posted": "2026-12-20T14:08:50.654Z"
   }
  ],
  "tournament": {
