@@ -3,21 +3,6 @@
   {
    "date": "2026-10-31",
    "sel": [
-    "is",
-    "ch",
-    "kz"
-   ],
-   "mode": "lines",
-   "seed": 880450,
-   "video": "2026-10-31-iceland-switzerland-kazakhstan-880450.mp4",
-   "slot": "2026-10-31T18",
-   "mediaId": "18178139890431757",
-   "permalink": "https://www.instagram.com/reel/DfKVkoCDAdx/",
-   "posted": "2026-10-31T14:10:00.632Z"
-  },
-  {
-   "date": "2026-10-31",
-   "sel": [
     "tr",
     "bg",
     "gr"
@@ -3112,6 +3097,22 @@
    "mediaId": "18449567344181942",
    "permalink": "https://www.instagram.com/reel/DhIuQVmS_o0/",
    "posted": "2026-12-19T16:10:26.999Z"
+  },
+  {
+   "date": "2026-12-20",
+   "sel": [
+    "et",
+    "it",
+    "nl"
+   ],
+   "mode": "lines",
+   "seed": 617441,
+   "video": "2026-12-20-ethiopia-italy-netherlands-617441.mp4",
+   "winner": "et",
+   "slot": "2026-12-20T12",
+   "mediaId": "18431884873158932",
+   "permalink": "https://www.instagram.com/reel/DhKcCiMFc2N/",
+   "posted": "2026-12-20T08:08:45.882Z"
   }
  ],
  "tournament": {
