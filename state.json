@@ -3,21 +3,6 @@
   {
    "date": "2026-10-31",
    "sel": [
-    "tr",
-    "bg",
-    "gr"
-   ],
-   "mode": "lines",
-   "seed": 883198,
-   "video": "2026-10-31-turkey-bulgaria-greece-883198.mp4",
-   "slot": "2026-10-31T20",
-   "mediaId": "18637692973028624",
-   "permalink": "https://www.instagram.com/reel/DfKjR-wktvG/",
-   "posted": "2026-10-31T16:09:15.739Z"
-  },
-  {
-   "date": "2026-10-31",
-   "sel": [
     "mt",
     "cy",
     "cu"
@@ -3113,6 +3098,22 @@
    "mediaId": "18431884873158932",
    "permalink": "https://www.instagram.com/reel/DhKcCiMFc2N/",
    "posted": "2026-12-20T08:08:45.882Z"
+  },
+  {
+   "date": "2026-12-20",
+   "sel": [
+    "nz",
+    "gb",
+    "au"
+   ],
+   "mode": "lines",
+   "seed": 439791,
+   "video": "2026-12-20-new-zealand-uk-australia-439791.mp4",
+   "winner": "nz",
+   "slot": "2026-12-20T16",
+   "mediaId": "18119608409114386",
+   "permalink": "https://www.instagram.com/reel/DhK3g32hX6M/",
+   "posted": "2026-12-20T12:08:49.013Z"
   }
  ],
  "tournament": {
