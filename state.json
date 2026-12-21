@@ -3,21 +3,6 @@
   {
    "date": "2026-11-01",
    "sel": [
-    "pe",
-    "mt",
-    "tr"
-   ],
-   "mode": "lines",
-   "seed": 250006,
-   "video": "2026-11-01-peru-malta-turkey-250006.mp4",
-   "slot": "2026-11-01T16",
-   "mediaId": "17997899793020841",
-   "permalink": "https://www.instagram.com/reel/DfMsyT-iY8o/",
-   "posted": "2026-11-01T12:10:45.525Z"
-  },
-  {
-   "date": "2026-11-01",
-   "sel": [
     "lt",
     "ca",
     "ir"
@@ -3118,6 +3103,22 @@
    "mediaId": "17927670918464372",
    "permalink": "https://www.instagram.com/reel/DhNcVfzMwJB/",
    "posted": "2026-12-21T12:09:38.073Z"
+  },
+  {
+   "date": "2026-12-21",
+   "sel": [
+    "jp",
+    "kr",
+    "kp"
+   ],
+   "mode": "lines",
+   "seed": 756234,
+   "video": "2026-12-21-japan-south-korea-north-korea-756234.mp4",
+   "winner": "kr",
+   "slot": "2026-12-21T18",
+   "mediaId": "18135986615508277",
+   "permalink": "https://www.instagram.com/reel/DhNqDV4J2Eh/",
+   "posted": "2026-12-21T14:08:55.177Z"
   }
  ],
  "tournament": {
