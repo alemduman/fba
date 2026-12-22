@@ -1,21 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-01",
-   "sel": [
-    "it",
-    "at",
-    "cl"
-   ],
-   "mode": "lines",
-   "seed": 285560,
-   "video": "2026-11-01-italy-austria-chile-285560.mp4",
-   "slot": "2026-11-01T22",
-   "mediaId": "18127095508982602",
-   "permalink": "https://www.instagram.com/reel/DfNV89bEtba/",
-   "posted": "2026-11-01T18:10:34.000Z"
-  },
-  {
    "date": "2026-11-02",
    "sel": [
     "br",
@@ -3121,6 +3106,22 @@
    "mediaId": "17877007644644969",
    "permalink": "https://www.instagram.com/reel/DhPl2pxIAuz/",
    "posted": "2026-12-22T08:10:56.074Z"
+  },
+  {
+   "date": "2026-12-22",
+   "sel": [
+    "bo",
+    "pe",
+    "cl"
+   ],
+   "mode": "lines",
+   "seed": 152861,
+   "video": "2026-12-22-bolivia-peru-chile-152861.mp4",
+   "winner": "cl",
+   "slot": "2026-12-22T16",
+   "mediaId": "18033183779696333",
+   "permalink": "https://www.instagram.com/reel/DhQBHl2iZi1/",
+   "posted": "2026-12-22T12:08:55.870Z"
   }
  ],
  "tournament": {
