@@ -3,21 +3,6 @@
   {
    "date": "2026-11-02",
    "sel": [
-    "pk",
-    "hu",
-    "si"
-   ],
-   "mode": "lines",
-   "seed": 614197,
-   "video": "2026-11-02-pakistan-hungary-slovenia-614197.mp4",
-   "slot": "2026-11-02T16",
-   "mediaId": "18141507889627612",
-   "permalink": "https://www.instagram.com/reel/DfPRbDEDHIU/",
-   "posted": "2026-11-02T12:09:22.892Z"
-  },
-  {
-   "date": "2026-11-02",
-   "sel": [
     "ba",
     "pl",
     "ie"
@@ -3125,6 +3110,22 @@
    "mediaId": "18162332452469789",
    "permalink": "https://www.instagram.com/reel/DhSKjOfJK8s/",
    "posted": "2026-12-23T08:10:27.902Z"
+  },
+  {
+   "date": "2026-12-23",
+   "sel": [
+    "gh",
+    "ng",
+    "sn"
+   ],
+   "mode": "lines",
+   "seed": 868256,
+   "video": "2026-12-23-ghana-nigeria-senegal-868256.mp4",
+   "winner": "gh",
+   "slot": "2026-12-23T16",
+   "mediaId": "18134233855642262",
+   "permalink": "https://www.instagram.com/reel/DhSl7XGhzna/",
+   "posted": "2026-12-23T12:09:36.935Z"
   }
  ],
  "tournament": {
