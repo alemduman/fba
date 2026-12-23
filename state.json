@@ -1,21 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-02",
-   "sel": [
-    "in",
-    "cn",
-    "ru"
-   ],
-   "mode": "lines",
-   "seed": 589081,
-   "video": "2026-11-02-india-china-russia-589081.mp4",
-   "slot": "2026-11-02T20",
-   "mediaId": "18107796983247555",
-   "permalink": "https://www.instagram.com/reel/DfPs4GkjtPO/",
-   "posted": "2026-11-02T16:09:15.647Z"
-  },
-  {
    "date": "2026-11-03",
    "sel": [
     "at",
@@ -3127,6 +3112,22 @@
    "mediaId": "18382668697242349",
    "permalink": "https://www.instagram.com/reel/DhSzognBebO/",
    "posted": "2026-12-23T14:08:51.771Z"
+  },
+  {
+   "date": "2026-12-23",
+   "sel": [
+    "be",
+    "nl",
+    "de"
+   ],
+   "mode": "lines",
+   "seed": 226760,
+   "video": "2026-12-23-belgium-netherlands-germany-226760.mp4",
+   "winner": "de",
+   "slot": "2026-12-23T20",
+   "mediaId": "18138137590796377",
+   "permalink": "https://www.instagram.com/reel/DhTBX4HBDrV/",
+   "posted": "2026-12-23T16:09:25.691Z"
   }
  ],
  "tournament": {
