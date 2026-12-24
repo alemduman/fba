@@ -3,21 +3,6 @@
   {
    "date": "2026-11-03",
    "sel": [
-    "at",
-    "mt",
-    "gb"
-   ],
-   "mode": "lines",
-   "seed": 788833,
-   "video": "2026-11-03-austria-malta-uk-788833.mp4",
-   "slot": "2026-11-03T12",
-   "mediaId": "17910398565576404",
-   "permalink": "https://www.instagram.com/reel/DfRayF5iBdT/",
-   "posted": "2026-11-03T08:09:39.937Z"
-  },
-  {
-   "date": "2026-11-03",
-   "sel": [
     "si",
     "br",
     "eg"
@@ -3128,6 +3113,21 @@
    "mediaId": "18138137590796377",
    "permalink": "https://www.instagram.com/reel/DhTBX4HBDrV/",
    "posted": "2026-12-23T16:09:25.691Z"
+  },
+  {
+   "date": "2026-12-24",
+   "sel": [
+    "pt",
+    "es"
+   ],
+   "mode": "lines",
+   "seed": 676901,
+   "video": "2026-12-24-portugal-spain-676901.mp4",
+   "winner": "es",
+   "slot": "2026-12-24T12",
+   "mediaId": "18060161330590307",
+   "permalink": "https://www.instagram.com/reel/DhUvPSoANlA/",
+   "posted": "2026-12-24T08:09:25.218Z"
   }
  ],
  "tournament": {
@@ -3135,37 +3135,37 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "done",
+  "phase": "live",
   "size": 8,
   "ids": [
-   "ru",
-   "ua",
-   "uz",
-   "kz",
-   "gr",
-   "tr",
-   "uy",
-   "ar"
+   "pt",
+   "es",
+   "de",
+   "pl",
+   "kr",
+   "kp",
+   "gh",
+   "ng"
   ],
   "name": "WORLD FLAG CUP",
-  "date": "2026-12-17",
+  "date": "2026-12-24",
   "W": [
    [
-    "ua",
-    "uz",
-    "tr",
-    "ar"
+    "es",
+    null,
+    null,
+    null
    ],
    [
-    "ua",
-    "ar"
+    null,
+    null
    ],
    [
-    "ua"
+    null
    ]
   ],
   "cur": {
-   "r": 2,
+   "r": 0,
    "m": 0
   }
  },
