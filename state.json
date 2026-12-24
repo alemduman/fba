@@ -3,21 +3,6 @@
   {
    "date": "2026-11-03",
    "sel": [
-    "cy",
-    "hr",
-    "ke"
-   ],
-   "mode": "lines",
-   "seed": 71967,
-   "video": "2026-11-03-cyprus-croatia-kenya-71967.mp4",
-   "slot": "2026-11-03T18",
-   "mediaId": "18635013853026108",
-   "permalink": "https://www.instagram.com/reel/DfSD77WDlL7/",
-   "posted": "2026-11-03T14:09:12.896Z"
-  },
-  {
-   "date": "2026-11-03",
-   "sel": [
     "cn",
     "ua",
     "az"
@@ -3128,6 +3113,21 @@
    "mediaId": "18111954647363487",
    "permalink": "https://www.instagram.com/reel/DhVKtF-sQCf/",
    "posted": "2026-12-24T12:09:26.500Z"
+  },
+  {
+   "date": "2026-12-24",
+   "sel": [
+    "kr",
+    "kp"
+   ],
+   "mode": "lines",
+   "seed": 935185,
+   "video": "2026-12-24-south-korea-north-korea-935185.mp4",
+   "winner": "kr",
+   "slot": "2026-12-24T18",
+   "mediaId": "18204910393385385",
+   "permalink": "https://www.instagram.com/reel/DhVYh7esYJa/",
+   "posted": "2026-12-24T14:09:43.465Z"
   }
  ],
  "tournament": {
@@ -3153,7 +3153,7 @@
    [
     "es",
     "de",
-    null,
+    "kr",
     null
    ],
    [
@@ -3166,7 +3166,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 1
+   "m": 2
   }
  },
  "lastRefresh": null
