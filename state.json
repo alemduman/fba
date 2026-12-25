@@ -3,21 +3,6 @@
   {
    "date": "2026-11-04",
    "sel": [
-    "fr",
-    "gr",
-    "mk"
-   ],
-   "mode": "lines",
-   "seed": 787599,
-   "video": "2026-11-04-france-greece-n-macedonia-787599.mp4",
-   "slot": "2026-11-04T12",
-   "mediaId": "18106779554359935",
-   "permalink": "https://www.instagram.com/reel/DfT_jb2EwKa/",
-   "posted": "2026-11-04T08:09:25.147Z"
-  },
-  {
-   "date": "2026-11-04",
-   "sel": [
     "kr",
     "lv",
     "dk"
@@ -3128,6 +3113,21 @@
    "mediaId": "17967206285999723",
    "permalink": "https://www.instagram.com/reel/DhVmKw1yHyK/",
    "posted": "2026-12-24T16:09:25.581Z"
+  },
+  {
+   "date": "2026-12-25",
+   "sel": [
+    "es",
+    "de"
+   ],
+   "mode": "lines",
+   "seed": 963456,
+   "video": "2026-12-25-spain-germany-963456.mp4",
+   "winner": "es",
+   "slot": "2026-12-25T12",
+   "mediaId": "18424935022086259",
+   "permalink": "https://www.instagram.com/reel/DhXUItyT9EW/",
+   "posted": "2026-12-25T08:10:10.143Z"
   }
  ],
  "tournament": {
@@ -3157,7 +3157,7 @@
     "ng"
    ],
    [
-    null,
+    "es",
     null
    ],
    [
@@ -3165,8 +3165,8 @@
    ]
   ],
   "cur": {
-   "r": 0,
-   "m": 3
+   "r": 1,
+   "m": 0
   }
  },
  "lastRefresh": null
