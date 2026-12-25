@@ -3,21 +3,6 @@
   {
    "date": "2026-11-04",
    "sel": [
-    "pt",
-    "ma",
-    "es"
-   ],
-   "mode": "lines",
-   "seed": 774733,
-   "video": "2026-11-04-portugal-morocco-spain-774733.mp4",
-   "slot": "2026-11-04T18",
-   "mediaId": "18643633645058105",
-   "permalink": "https://www.instagram.com/reel/DfUovPJgO8j/",
-   "posted": "2026-11-04T14:09:20.554Z"
-  },
-  {
-   "date": "2026-11-04",
-   "sel": [
     "mx",
     "vn",
     "lt"
@@ -3128,6 +3113,21 @@
    "mediaId": "18107147219561971",
    "permalink": "https://www.instagram.com/reel/DhXvjVghWdG/",
    "posted": "2026-12-25T12:09:52.315Z"
+  },
+  {
+   "date": "2026-12-25",
+   "sel": [
+    "es",
+    "ng"
+   ],
+   "mode": "lines",
+   "seed": 337918,
+   "video": "2026-12-25-spain-nigeria-337918.mp4",
+   "winner": "es",
+   "slot": "2026-12-25T18",
+   "mediaId": "17992089240120868",
+   "permalink": "https://www.instagram.com/reel/DhX9QbrK2pP/",
+   "posted": "2026-12-25T14:09:38.946Z"
   }
  ],
  "tournament": {
@@ -3135,7 +3135,7 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "live",
+  "phase": "done",
   "size": 8,
   "ids": [
    "pt",
@@ -3161,12 +3161,12 @@
     "ng"
    ],
    [
-    null
+    "es"
    ]
   ],
   "cur": {
-   "r": 1,
-   "m": 1
+   "r": 2,
+   "m": 0
   }
  },
  "lastRefresh": null
