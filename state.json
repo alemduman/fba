@@ -3,21 +3,6 @@
   {
    "date": "2026-11-04",
    "sel": [
-    "kr",
-    "lv",
-    "dk"
-   ],
-   "mode": "lines",
-   "seed": 313045,
-   "video": "2026-11-04-south-korea-latvia-denmark-313045.mp4",
-   "slot": "2026-11-04T16",
-   "mediaId": "18122795654059622",
-   "permalink": "https://www.instagram.com/reel/DfUa-3PjTwV/",
-   "posted": "2026-11-04T12:09:10.172Z"
-  },
-  {
-   "date": "2026-11-04",
-   "sel": [
     "pt",
     "ma",
     "es"
@@ -3128,6 +3113,21 @@
    "mediaId": "18424935022086259",
    "permalink": "https://www.instagram.com/reel/DhXUItyT9EW/",
    "posted": "2026-12-25T08:10:10.143Z"
+  },
+  {
+   "date": "2026-12-25",
+   "sel": [
+    "kr",
+    "ng"
+   ],
+   "mode": "lines",
+   "seed": 134067,
+   "video": "2026-12-25-south-korea-nigeria-134067.mp4",
+   "winner": "ng",
+   "slot": "2026-12-25T16",
+   "mediaId": "18107147219561971",
+   "permalink": "https://www.instagram.com/reel/DhXvjVghWdG/",
+   "posted": "2026-12-25T12:09:52.315Z"
   }
  ],
  "tournament": {
@@ -3158,7 +3158,7 @@
    ],
    [
     "es",
-    null
+    "ng"
    ],
    [
     null
@@ -3166,7 +3166,7 @@
   ],
   "cur": {
    "r": 1,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
