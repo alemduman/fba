@@ -1,20 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-05",
-   "sel": [
-    "pk",
-    "in"
-   ],
-   "mode": "lines",
-   "seed": 229712,
-   "video": "2026-11-05-pakistan-india-229712.mp4",
-   "slot": "2026-11-05T18",
-   "mediaId": "17877293115586526",
-   "permalink": "https://www.instagram.com/reel/DfXNlNfjYVS/",
-   "posted": "2026-11-05T14:09:37.976Z"
-  },
-  {
    "date": "2026-11-06",
    "sel": [
     "ir",
@@ -3133,6 +3119,22 @@
    "mediaId": "17953198017076604",
    "permalink": "https://www.instagram.com/reel/DhaURWehfxv/",
    "posted": "2026-12-26T12:09:13.794Z"
+  },
+  {
+   "date": "2026-12-26",
+   "sel": [
+    "uz",
+    "kg",
+    "kz"
+   ],
+   "mode": "lines",
+   "seed": 8116,
+   "video": "2026-12-26-uzbekistan-kyrgyzstan-kazakhstan-8116.mp4",
+   "winner": "kg",
+   "slot": "2026-12-26T18",
+   "mediaId": "18134788652314965",
+   "permalink": "https://www.instagram.com/reel/DhaiBy2KYH-/",
+   "posted": "2026-12-26T14:11:19.100Z"
   }
  ],
  "tournament": {
