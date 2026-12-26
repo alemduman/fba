@@ -3,20 +3,6 @@
   {
    "date": "2026-11-05",
    "sel": [
-    "ie",
-    "gb"
-   ],
-   "mode": "lines",
-   "seed": 618046,
-   "video": "2026-11-05-ireland-uk-618046.mp4",
-   "slot": "2026-11-05T12",
-   "mediaId": "17916670047538557",
-   "permalink": "https://www.instagram.com/reel/DfWkUCekTMu/",
-   "posted": "2026-11-05T08:09:09.807Z"
-  },
-  {
-   "date": "2026-11-05",
-   "sel": [
     "ro",
     "hu"
    ],
@@ -3129,6 +3115,22 @@
    "mediaId": "17925536448241010",
    "permalink": "https://www.instagram.com/reel/DhYK9OooGa_/",
    "posted": "2026-12-25T16:09:19.522Z"
+  },
+  {
+   "date": "2026-12-26",
+   "sel": [
+    "fr",
+    "us",
+    "gb"
+   ],
+   "mode": "lines",
+   "seed": 110098,
+   "video": "2026-12-26-france-usa-uk-110098.mp4",
+   "winner": "gb",
+   "slot": "2026-12-26T12",
+   "mediaId": "18114673822915982",
+   "permalink": "https://www.instagram.com/reel/DhZ41SwKhb0/",
+   "posted": "2026-12-26T08:08:57.444Z"
   }
  ],
  "tournament": {
