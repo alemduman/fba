@@ -3,20 +3,6 @@
   {
    "date": "2026-11-05",
    "sel": [
-    "ro",
-    "hu"
-   ],
-   "mode": "lines",
-   "seed": 564780,
-   "video": "2026-11-05-romania-hungary-564780.mp4",
-   "slot": "2026-11-05T16",
-   "mediaId": "17963706518996952",
-   "permalink": "https://www.instagram.com/reel/DfW_zrmjiNH/",
-   "posted": "2026-11-05T12:09:22.505Z"
-  },
-  {
-   "date": "2026-11-05",
-   "sel": [
     "pk",
     "in"
    ],
@@ -3131,6 +3117,22 @@
    "mediaId": "18114673822915982",
    "permalink": "https://www.instagram.com/reel/DhZ41SwKhb0/",
    "posted": "2026-12-26T08:08:57.444Z"
+  },
+  {
+   "date": "2026-12-26",
+   "sel": [
+    "sk",
+    "hu",
+    "ro"
+   ],
+   "mode": "lines",
+   "seed": 528656,
+   "video": "2026-12-26-slovakia-hungary-romania-528656.mp4",
+   "winner": "ro",
+   "slot": "2026-12-26T16",
+   "mediaId": "17953198017076604",
+   "permalink": "https://www.instagram.com/reel/DhaURWehfxv/",
+   "posted": "2026-12-26T12:09:13.794Z"
   }
  ],
  "tournament": {
