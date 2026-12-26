@@ -3,20 +3,6 @@
   {
    "date": "2026-11-06",
    "sel": [
-    "ir",
-    "sa"
-   ],
-   "mode": "lines",
-   "seed": 76856,
-   "video": "2026-11-06-iran-saudi-76856.mp4",
-   "slot": "2026-11-06T12",
-   "mediaId": "18075440378779543",
-   "permalink": "https://www.instagram.com/reel/DfZJHXZFNPD/",
-   "posted": "2026-11-06T08:09:31.006Z"
-  },
-  {
-   "date": "2026-11-06",
-   "sel": [
     "ie",
     "ro"
    ],
@@ -3135,6 +3121,22 @@
    "mediaId": "18134788652314965",
    "permalink": "https://www.instagram.com/reel/DhaiBy2KYH-/",
    "posted": "2026-12-26T14:11:19.100Z"
+  },
+  {
+   "date": "2026-12-26",
+   "sel": [
+    "pk",
+    "in",
+    "cn"
+   ],
+   "mode": "lines",
+   "seed": 559728,
+   "video": "2026-12-26-pakistan-india-china-559728.mp4",
+   "winner": "pk",
+   "slot": "2026-12-26T20",
+   "mediaId": "18132494146895456",
+   "permalink": "https://www.instagram.com/reel/Dhav0GuBxkO/",
+   "posted": "2026-12-26T16:09:59.330Z"
   }
  ],
  "tournament": {
