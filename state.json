@@ -1,20 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-06",
-   "sel": [
-    "ro",
-    "in"
-   ],
-   "mode": "lines",
-   "seed": 41651,
-   "video": "2026-11-06-romania-india-41651.mp4",
-   "slot": "2026-11-06T20",
-   "mediaId": "18119877566079574",
-   "permalink": "https://www.instagram.com/reel/DfZ-wA9AhTH/",
-   "posted": "2026-11-06T15:57:49.136Z"
-  },
-  {
    "date": "2026-11-07",
    "sel": [
     "cz",
@@ -3141,6 +3127,22 @@
    "mediaId": "18122204699025721",
    "permalink": "https://www.instagram.com/reel/Dhc5HTnI9PJ/",
    "posted": "2026-12-27T12:09:36.422Z"
+  },
+  {
+   "date": "2026-12-27",
+   "sel": [
+    "id",
+    "se",
+    "lu"
+   ],
+   "mode": "lines",
+   "seed": 180542,
+   "video": "2026-12-27-indonesia-sweden-luxembourg-180542.mp4",
+   "winner": "lu",
+   "slot": "2026-12-27T18",
+   "mediaId": "18170663806434404",
+   "permalink": "https://www.instagram.com/reel/DhdGzXGhJZ9/",
+   "posted": "2026-12-27T14:09:16.829Z"
   }
  ],
  "tournament": {
