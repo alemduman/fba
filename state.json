@@ -3,20 +3,6 @@
   {
    "date": "2026-11-06",
    "sel": [
-    "ie",
-    "ro"
-   ],
-   "mode": "lines",
-   "seed": 721876,
-   "video": "2026-11-06-ireland-romania-721876.mp4",
-   "slot": "2026-11-06T16",
-   "mediaId": "17965207362234828",
-   "permalink": "https://www.instagram.com/reel/DfZktyACQox/",
-   "posted": "2026-11-06T12:10:21.429Z"
-  },
-  {
-   "date": "2026-11-06",
-   "sel": [
     "in",
     "ir"
    ],
@@ -3137,6 +3123,22 @@
    "mediaId": "18132494146895456",
    "permalink": "https://www.instagram.com/reel/Dhav0GuBxkO/",
    "posted": "2026-12-26T16:09:59.330Z"
+  },
+  {
+   "date": "2026-12-27",
+   "sel": [
+    "no",
+    "cu",
+    "gr"
+   ],
+   "mode": "lines",
+   "seed": 566059,
+   "video": "2026-12-27-norway-cuba-greece-566059.mp4",
+   "winner": "no",
+   "slot": "2026-12-27T12",
+   "mediaId": "18170796643427897",
+   "permalink": "https://www.instagram.com/reel/DhcdnI-M20x/",
+   "posted": "2026-12-27T08:09:18.974Z"
   }
  ],
  "tournament": {
