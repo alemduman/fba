@@ -1,21 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-07",
-   "sel": [
-    "kg",
-    "uz",
-    "kz"
-   ],
-   "mode": "lines",
-   "seed": 977213,
-   "video": "2026-11-07-kyrgyzstan-uzbekistan-kazakhstan-977213.mp4",
-   "slot": "2026-11-07T20",
-   "mediaId": "18102226316540761",
-   "permalink": "https://www.instagram.com/reel/Dfck6EtDiNx/",
-   "posted": "2026-11-07T16:09:50.735Z"
-  },
-  {
    "date": "2026-11-08",
    "sel": [
     "si",
@@ -3146,6 +3131,22 @@
    "mediaId": "18099105140697835",
    "permalink": "https://www.instagram.com/reel/Dhfd4hTHNoe/",
    "posted": "2026-12-28T12:08:54.118Z"
+  },
+  {
+   "date": "2026-12-28",
+   "sel": [
+    "ba",
+    "hr",
+    "rs"
+   ],
+   "mode": "lines",
+   "seed": 747807,
+   "video": "2026-12-28-bosnia-croatia-serbia-747807.mp4",
+   "winner": "hr",
+   "slot": "2026-12-28T18",
+   "mediaId": "17922729753261454",
+   "permalink": "https://www.instagram.com/reel/DhfrotIBq4T/",
+   "posted": "2026-12-28T14:09:33.092Z"
   }
  ],
  "tournament": {
