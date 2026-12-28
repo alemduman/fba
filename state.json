@@ -3,21 +3,6 @@
   {
    "date": "2026-11-07",
    "sel": [
-    "de",
-    "cy",
-    "bg"
-   ],
-   "mode": "lines",
-   "seed": 906082,
-   "video": "2026-11-07-germany-cyprus-bulgaria-906082.mp4",
-   "slot": "2026-11-07T16",
-   "mediaId": "18091568246270283",
-   "permalink": "https://www.instagram.com/reel/DfcJYzdFVN1/",
-   "posted": "2026-11-07T12:09:24.252Z"
-  },
-  {
-   "date": "2026-11-07",
-   "sel": [
     "ch",
     "pl",
     "pt"
@@ -3144,6 +3129,22 @@
    "mediaId": "18008827946874807",
    "permalink": "https://www.instagram.com/reel/DhdUkx9zDji/",
    "posted": "2026-12-27T16:09:36.574Z"
+  },
+  {
+   "date": "2026-12-28",
+   "sel": [
+    "ve",
+    "ec",
+    "co"
+   ],
+   "mode": "lines",
+   "seed": 518607,
+   "video": "2026-12-28-venezuela-ecuador-colombia-518607.mp4",
+   "winner": "ec",
+   "slot": "2026-12-28T12",
+   "mediaId": "18006744723110654",
+   "permalink": "https://www.instagram.com/reel/DhfCfKBhBCN/",
+   "posted": "2026-12-28T08:09:46.002Z"
   }
  ],
  "tournament": {
