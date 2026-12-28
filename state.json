@@ -3,22 +3,6 @@
   {
    "date": "2026-11-08",
    "sel": [
-    "si",
-    "us",
-    "cl"
-   ],
-   "mode": "lines",
-   "seed": 997703,
-   "video": "2026-11-08-slovenia-usa-chile-997703.mp4",
-   "winner": "si",
-   "slot": "2026-11-08T12",
-   "mediaId": "18040824383853356",
-   "permalink": "https://www.instagram.com/reel/DfeStYCk4nW/",
-   "posted": "2026-11-08T08:09:10.497Z"
-  },
-  {
-   "date": "2026-11-08",
-   "sel": [
     "lv",
     "ee",
     "lt"
@@ -3147,6 +3131,22 @@
    "mediaId": "17922729753261454",
    "permalink": "https://www.instagram.com/reel/DhfrotIBq4T/",
    "posted": "2026-12-28T14:09:33.092Z"
+  },
+  {
+   "date": "2026-12-28",
+   "sel": [
+    "at",
+    "si",
+    "it"
+   ],
+   "mode": "lines",
+   "seed": 430419,
+   "video": "2026-12-28-austria-slovenia-italy-430419.mp4",
+   "winner": "si",
+   "slot": "2026-12-28T20",
+   "mediaId": "17986352730148694",
+   "permalink": "https://www.instagram.com/reel/Dhf5U_UzOkA/",
+   "posted": "2026-12-28T16:09:14.996Z"
   }
  ],
  "tournament": {
