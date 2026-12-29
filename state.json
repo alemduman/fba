@@ -3,22 +3,6 @@
   {
    "date": "2026-11-08",
    "sel": [
-    "ba",
-    "gr",
-    "mk"
-   ],
-   "mode": "lines",
-   "seed": 512739,
-   "video": "2026-11-08-bosnia-greece-n-macedonia-512739.mp4",
-   "winner": "gr",
-   "slot": "2026-11-08T18",
-   "mediaId": "18034221323907558",
-   "permalink": "https://www.instagram.com/reel/Dfe8A1LjEtq/",
-   "posted": "2026-11-08T14:10:20.206Z"
-  },
-  {
-   "date": "2026-11-08",
-   "sel": [
     "fr",
     "cn",
     "nl"
@@ -3147,6 +3131,22 @@
    "mediaId": "17962086870341345",
    "permalink": "https://www.instagram.com/reel/DhhnP5eCCzX/",
    "posted": "2026-12-29T08:09:43.908Z"
+  },
+  {
+   "date": "2026-12-29",
+   "sel": [
+    "cy",
+    "tr",
+    "gr"
+   ],
+   "mode": "lines",
+   "seed": 670500,
+   "video": "2026-12-29-cyprus-turkey-greece-670500.mp4",
+   "winner": "tr",
+   "slot": "2026-12-29T16",
+   "mediaId": "18135499814498912",
+   "permalink": "https://www.instagram.com/reel/DhiCs7EBRbM/",
+   "posted": "2026-12-29T12:10:11.579Z"
   }
  ],
  "tournament": {
