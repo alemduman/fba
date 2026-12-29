@@ -3,22 +3,6 @@
   {
    "date": "2026-11-08",
    "sel": [
-    "lv",
-    "ee",
-    "lt"
-   ],
-   "mode": "lines",
-   "seed": 937453,
-   "video": "2026-11-08-latvia-estonia-lithuania-937453.mp4",
-   "winner": "ee",
-   "slot": "2026-11-08T16",
-   "mediaId": "17957765637032760",
-   "permalink": "https://www.instagram.com/reel/DfeuMUgjDh1/",
-   "posted": "2026-11-08T12:09:30.427Z"
-  },
-  {
-   "date": "2026-11-08",
-   "sel": [
     "ba",
     "gr",
     "mk"
@@ -3147,6 +3131,22 @@
    "mediaId": "17986352730148694",
    "permalink": "https://www.instagram.com/reel/Dhf5U_UzOkA/",
    "posted": "2026-12-28T16:09:14.996Z"
+  },
+  {
+   "date": "2026-12-29",
+   "sel": [
+    "ee",
+    "mx",
+    "nl"
+   ],
+   "mode": "lines",
+   "seed": 339003,
+   "video": "2026-12-29-estonia-mexico-netherlands-339003.mp4",
+   "winner": "ee",
+   "slot": "2026-12-29T12",
+   "mediaId": "17962086870341345",
+   "permalink": "https://www.instagram.com/reel/DhhnP5eCCzX/",
+   "posted": "2026-12-29T08:09:43.908Z"
   }
  ],
  "tournament": {
