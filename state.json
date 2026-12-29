@@ -3,22 +3,6 @@
   {
    "date": "2026-11-09",
    "sel": [
-    "mt",
-    "lu",
-    "qa"
-   ],
-   "mode": "lines",
-   "seed": 966979,
-   "video": "2026-11-09-malta-luxembourg-qatar-966979.mp4",
-   "winner": "qa",
-   "slot": "2026-11-09T12",
-   "mediaId": "17940954102394753",
-   "permalink": "https://www.instagram.com/reel/Dfg3gsMEbTU/",
-   "posted": "2026-11-09T08:09:22.410Z"
-  },
-  {
-   "date": "2026-11-09",
-   "sel": [
     "hu",
     "me",
     "sk"
@@ -3147,6 +3131,22 @@
    "mediaId": "18426455776081130",
    "permalink": "https://www.instagram.com/reel/DhiQdKFKH5p/",
    "posted": "2026-12-29T14:10:10.685Z"
+  },
+  {
+   "date": "2026-12-29",
+   "sel": [
+    "ru",
+    "ua",
+    "by"
+   ],
+   "mode": "lines",
+   "seed": 293329,
+   "video": "2026-12-29-russia-ukraine-belarus-293329.mp4",
+   "winner": "ua",
+   "slot": "2026-12-29T20",
+   "mediaId": "18002635506098475",
+   "permalink": "https://www.instagram.com/reel/DhieHNdCSMC/",
+   "posted": "2026-12-29T16:09:05.634Z"
   }
  ],
  "tournament": {
