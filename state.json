@@ -1,22 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-09",
-   "sel": [
-    "in",
-    "au",
-    "gb"
-   ],
-   "mode": "lines",
-   "seed": 695775,
-   "video": "2026-11-09-india-australia-uk-695775.mp4",
-   "winner": "au",
-   "slot": "2026-11-09T20",
-   "mediaId": "18137774233709760",
-   "permalink": "https://www.instagram.com/reel/DfhvC5tFNsg/",
-   "posted": "2026-11-09T16:14:34.144Z"
-  },
-  {
    "date": "2026-11-10",
    "sel": [
     "rs",
@@ -3147,6 +3131,22 @@
    "mediaId": "18349341280275123",
    "permalink": "https://www.instagram.com/reel/DhknlNhBG0-/",
    "posted": "2026-12-30T12:10:28.953Z"
+  },
+  {
+   "date": "2026-12-30",
+   "sel": [
+    "ao",
+    "br",
+    "pt"
+   ],
+   "mode": "lines",
+   "seed": 754795,
+   "video": "2026-12-30-angola-brazil-portugal-754795.mp4",
+   "winner": "ao",
+   "slot": "2026-12-30T18",
+   "mediaId": "18143092561733776",
+   "permalink": "https://www.instagram.com/reel/Dhk1MMAgEcX/",
+   "posted": "2026-12-30T14:09:16.394Z"
   }
  ],
  "tournament": {
