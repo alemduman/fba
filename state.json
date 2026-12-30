@@ -3,22 +3,6 @@
   {
    "date": "2026-11-10",
    "sel": [
-    "rs",
-    "xk",
-    "al"
-   ],
-   "mode": "lines",
-   "seed": 715414,
-   "video": "2026-11-10-serbia-kosovo-albania-715414.mp4",
-   "winner": "xk",
-   "slot": "2026-11-10T12",
-   "mediaId": "18025371050717053",
-   "permalink": "https://www.instagram.com/reel/DfjcYlBjUn0/",
-   "posted": "2026-11-10T08:09:58.875Z"
-  },
-  {
-   "date": "2026-11-10",
-   "sel": [
     "us",
     "ca",
     "mx"
@@ -3147,6 +3131,22 @@
    "mediaId": "18143092561733776",
    "permalink": "https://www.instagram.com/reel/Dhk1MMAgEcX/",
    "posted": "2026-12-30T14:09:16.394Z"
+  },
+  {
+   "date": "2026-12-30",
+   "sel": [
+    "se",
+    "rs",
+    "id"
+   ],
+   "mode": "lines",
+   "seed": 120244,
+   "video": "2026-12-30-sweden-serbia-indonesia-120244.mp4",
+   "winner": "rs",
+   "slot": "2026-12-30T20",
+   "mediaId": "18124754162591286",
+   "permalink": "https://www.instagram.com/reel/DhlFMS2BEpk/",
+   "posted": "2026-12-30T16:29:07.738Z"
   }
  ],
  "tournament": {
