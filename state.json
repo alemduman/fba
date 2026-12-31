@@ -3,22 +3,6 @@
   {
    "date": "2026-11-11",
    "sel": [
-    "cb_bmw",
-    "cb_mb",
-    "cb_aud"
-   ],
-   "mode": "lines",
-   "seed": 285924,
-   "video": "2026-11-11-bmw-mercedes-audi-285924.mp4",
-   "winner": "cb_bmw",
-   "slot": "2026-11-11T16",
-   "mediaId": "18110016614524070",
-   "permalink": "https://www.instagram.com/reel/Dfmco_ujiuP/",
-   "posted": "2026-11-11T12:09:58.129Z"
-  },
-  {
-   "date": "2026-11-11",
-   "sel": [
     "gr",
     "it",
     "es"
@@ -3144,6 +3128,21 @@
    "mediaId": "17998268355067480",
    "permalink": "https://www.instagram.com/reel/DhnZ_ShhC3z/",
    "posted": "2026-12-31T14:09:47.517Z"
+  },
+  {
+   "date": "2026-12-31",
+   "sel": [
+    "ar",
+    "de"
+   ],
+   "mode": "lines",
+   "seed": 426670,
+   "video": "2026-12-31-argentina-germany-426670.mp4",
+   "winner": "de",
+   "slot": "2026-12-31T20",
+   "mediaId": "18126252040971830",
+   "permalink": "https://www.instagram.com/reel/DhnnvSgO75e/",
+   "posted": "2026-12-31T16:09:29.201Z"
   }
  ],
  "tournament": {
@@ -3170,7 +3169,7 @@
     "no",
     "co",
     "ie",
-    null
+    "de"
    ],
    [
     null,
@@ -3182,7 +3181,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 2
+   "m": 3
   }
  },
  "lastRefresh": null
