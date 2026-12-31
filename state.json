@@ -3,22 +3,6 @@
   {
    "date": "2026-11-11",
    "sel": [
-    "fc_rma",
-    "fc_bar",
-    "fc_atm"
-   ],
-   "mode": "lines",
-   "seed": 289720,
-   "video": "2026-11-11-real-madrid-barcelona-atletico-289720.mp4",
-   "winner": "fc_rma",
-   "slot": "2026-11-11T12",
-   "mediaId": "18096661820479248",
-   "permalink": "https://www.instagram.com/reel/DfmBHNLDHtI/",
-   "posted": "2026-11-11T08:09:23.795Z"
-  },
-  {
-   "date": "2026-11-11",
-   "sel": [
     "cb_bmw",
     "cb_mb",
     "cb_aud"
@@ -3145,6 +3129,21 @@
    "mediaId": "18359201878271750",
    "permalink": "https://www.instagram.com/reel/DhnMRJBhjiV/",
    "posted": "2026-12-31T12:09:52.021Z"
+  },
+  {
+   "date": "2026-12-31",
+   "sel": [
+    "gb",
+    "ie"
+   ],
+   "mode": "lines",
+   "seed": 260956,
+   "video": "2026-12-31-uk-ireland-260956.mp4",
+   "winner": "ie",
+   "slot": "2026-12-31T18",
+   "mediaId": "17998268355067480",
+   "permalink": "https://www.instagram.com/reel/DhnZ_ShhC3z/",
+   "posted": "2026-12-31T14:09:47.517Z"
   }
  ],
  "tournament": {
@@ -3170,7 +3169,7 @@
    [
     "no",
     "co",
-    null,
+    "ie",
     null
    ],
    [
@@ -3183,7 +3182,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 1
+   "m": 2
   }
  },
  "lastRefresh": null
