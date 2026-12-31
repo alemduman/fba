@@ -3,22 +3,6 @@
   {
    "date": "2026-11-10",
    "sel": [
-    "us",
-    "ca",
-    "mx"
-   ],
-   "mode": "lines",
-   "seed": 528656,
-   "video": "2026-11-10-usa-canada-mexico-528656.mp4",
-   "winner": "ca",
-   "slot": "2026-11-10T18",
-   "mediaId": "18118626296014175",
-   "permalink": "https://www.instagram.com/reel/DfkFqdJDAtt/",
-   "posted": "2026-11-10T14:10:54.791Z"
-  },
-  {
-   "date": "2026-11-10",
-   "sel": [
     "cz",
     "de",
     "at"
@@ -3147,6 +3131,21 @@
    "mediaId": "18124754162591286",
    "permalink": "https://www.instagram.com/reel/DhlFMS2BEpk/",
    "posted": "2026-12-30T16:29:07.738Z"
+  },
+  {
+   "date": "2026-12-31",
+   "sel": [
+    "se",
+    "no"
+   ],
+   "mode": "lines",
+   "seed": 983672,
+   "video": "2026-12-31-sweden-norway-983672.mp4",
+   "winner": "no",
+   "slot": "2026-12-31T12",
+   "mediaId": "18141869380659666",
+   "permalink": "https://www.instagram.com/reel/DhmwzDwRO8x/",
+   "posted": "2026-12-31T08:10:25.193Z"
   }
  ],
  "tournament": {
@@ -3154,37 +3153,37 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "done",
+  "phase": "live",
   "size": 8,
   "ids": [
-   "pt",
-   "es",
-   "de",
-   "pl",
-   "kr",
-   "kp",
-   "gh",
-   "ng"
+   "se",
+   "no",
+   "co",
+   "ve",
+   "gb",
+   "ie",
+   "ar",
+   "de"
   ],
   "name": "WORLD FLAG CUP",
-  "date": "2026-12-24",
+  "date": "2026-12-31",
   "W": [
    [
-    "es",
-    "de",
-    "kr",
-    "ng"
+    "no",
+    null,
+    null,
+    null
    ],
    [
-    "es",
-    "ng"
+    null,
+    null
    ],
    [
-    "es"
+    null
    ]
   ],
   "cur": {
-   "r": 2,
+   "r": 0,
    "m": 0
   }
  },
