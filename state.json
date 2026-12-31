@@ -1,22 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-10",
-   "sel": [
-    "cz",
-    "de",
-    "at"
-   ],
-   "mode": "lines",
-   "seed": 648905,
-   "video": "2026-11-10-czechia-germany-austria-648905.mp4",
-   "winner": "cz",
-   "slot": "2026-11-10T20",
-   "mediaId": "18112419211930741",
-   "permalink": "https://www.instagram.com/reel/DfkTVctDerI/",
-   "posted": "2026-11-10T16:10:11.843Z"
-  },
-  {
    "date": "2026-11-11",
    "sel": [
     "fc_rma",
@@ -3146,6 +3130,21 @@
    "mediaId": "18141869380659666",
    "permalink": "https://www.instagram.com/reel/DhmwzDwRO8x/",
    "posted": "2026-12-31T08:10:25.193Z"
+  },
+  {
+   "date": "2026-12-31",
+   "sel": [
+    "co",
+    "ve"
+   ],
+   "mode": "lines",
+   "seed": 812200,
+   "video": "2026-12-31-colombia-venezuela-812200.mp4",
+   "winner": "co",
+   "slot": "2026-12-31T16",
+   "mediaId": "18359201878271750",
+   "permalink": "https://www.instagram.com/reel/DhnMRJBhjiV/",
+   "posted": "2026-12-31T12:09:52.021Z"
   }
  ],
  "tournament": {
@@ -3170,7 +3169,7 @@
   "W": [
    [
     "no",
-    null,
+    "co",
     null,
     null
    ],
@@ -3184,7 +3183,7 @@
   ],
   "cur": {
    "r": 0,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
