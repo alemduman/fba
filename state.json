@@ -1,21 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-11",
-   "sel": [
-    "gr",
-    "it",
-    "es"
-   ],
-   "mode": "lines",
-   "seed": 134048,
-   "video": "2026-11-11-greece-italy-spain-134048.mp4",
-   "winner": "es",
-   "mediaId": "17955751281278637",
-   "permalink": "https://www.instagram.com/reel/DfnNPoMAUAt/",
-   "posted": "2026-11-11T19:14:43.375Z"
-  },
-  {
    "date": "2026-11-12",
    "sel": [
     "fc_mun",
@@ -3143,6 +3128,21 @@
    "mediaId": "18126252040971830",
    "permalink": "https://www.instagram.com/reel/DhnnvSgO75e/",
    "posted": "2026-12-31T16:09:29.201Z"
+  },
+  {
+   "date": "2027-01-01",
+   "sel": [
+    "no",
+    "co"
+   ],
+   "mode": "lines",
+   "seed": 162951,
+   "video": "2027-01-01-norway-colombia-162951.mp4",
+   "winner": "no",
+   "slot": "2027-01-01T12",
+   "mediaId": "18126874565057837",
+   "permalink": "https://www.instagram.com/reel/DhpVs5whVsF/",
+   "posted": "2027-01-01T08:09:54.292Z"
   }
  ],
  "tournament": {
@@ -3172,7 +3172,7 @@
     "de"
    ],
    [
-    null,
+    "no",
     null
    ],
    [
@@ -3180,8 +3180,8 @@
    ]
   ],
   "cur": {
-   "r": 0,
-   "m": 3
+   "r": 1,
+   "m": 0
   }
  },
  "lastRefresh": null
