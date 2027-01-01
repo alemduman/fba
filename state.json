@@ -3,21 +3,6 @@
   {
    "date": "2026-11-12",
    "sel": [
-    "uy",
-    "ar"
-   ],
-   "mode": "lines",
-   "seed": 700449,
-   "video": "2026-11-12-uruguay-argentina-700449.mp4",
-   "winner": "uy",
-   "slot": "2026-11-12T18",
-   "mediaId": "17899856100678903",
-   "permalink": "https://www.instagram.com/reel/DfpPDRVGIiS/",
-   "posted": "2026-11-12T14:08:55.222Z"
-  },
-  {
-   "date": "2026-11-12",
-   "sel": [
     "mx",
     "es"
    ],
@@ -3142,6 +3127,22 @@
    "mediaId": "18141792769777633",
    "permalink": "https://www.instagram.com/reel/Dhp-zBahILi/",
    "posted": "2027-01-01T14:09:23.925Z"
+  },
+  {
+   "date": "2027-01-01",
+   "sel": [
+    "gr",
+    "us",
+    "nl"
+   ],
+   "mode": "lines",
+   "seed": 365918,
+   "video": "2027-01-01-greece-usa-netherlands-365918.mp4",
+   "winner": "gr",
+   "slot": "2027-01-01T20",
+   "mediaId": "17998186752089536",
+   "permalink": "https://www.instagram.com/reel/DhqMhuuQvNl/",
+   "posted": "2027-01-01T16:08:51.102Z"
   }
  ],
  "tournament": {
