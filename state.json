@@ -3,22 +3,6 @@
   {
    "date": "2026-11-12",
    "sel": [
-    "fc_mun",
-    "fc_mci",
-    "fc_ars"
-   ],
-   "mode": "lines",
-   "seed": 101566,
-   "video": "2026-11-12-man-united-man-city-arsenal-101566.mp4",
-   "winner": "fc_mci",
-   "slot": "2026-11-12T12",
-   "mediaId": "18377408587211349",
-   "permalink": "https://www.instagram.com/reel/Dfol2H4gmA2/",
-   "posted": "2026-11-12T08:09:18.272Z"
-  },
-  {
-   "date": "2026-11-12",
-   "sel": [
     "br",
     "pt"
    ],
@@ -3143,6 +3127,21 @@
    "mediaId": "18126874565057837",
    "permalink": "https://www.instagram.com/reel/DhpVs5whVsF/",
    "posted": "2027-01-01T08:09:54.292Z"
+  },
+  {
+   "date": "2027-01-01",
+   "sel": [
+    "ie",
+    "de"
+   ],
+   "mode": "lines",
+   "seed": 285196,
+   "video": "2027-01-01-ireland-germany-285196.mp4",
+   "winner": "ie",
+   "slot": "2027-01-01T16",
+   "mediaId": "18115396529287637",
+   "permalink": "https://www.instagram.com/reel/DhpxE7cxSud/",
+   "posted": "2027-01-01T12:09:06.577Z"
   }
  ],
  "tournament": {
@@ -3173,7 +3172,7 @@
    ],
    [
     "no",
-    null
+    "ie"
    ],
    [
     null
@@ -3181,7 +3180,7 @@
   ],
   "cur": {
    "r": 1,
-   "m": 0
+   "m": 1
   }
  },
  "lastRefresh": null
