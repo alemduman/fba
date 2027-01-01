@@ -3,21 +3,6 @@
   {
    "date": "2026-11-12",
    "sel": [
-    "br",
-    "pt"
-   ],
-   "mode": "lines",
-   "seed": 793983,
-   "video": "2026-11-12-brazil-portugal-793983.mp4",
-   "winner": "pt",
-   "slot": "2026-11-12T16",
-   "mediaId": "17997373035062074",
-   "permalink": "https://www.instagram.com/reel/DfpBVY7idZW/",
-   "posted": "2026-11-12T12:09:06.360Z"
-  },
-  {
-   "date": "2026-11-12",
-   "sel": [
     "uy",
     "ar"
    ],
@@ -3142,6 +3127,21 @@
    "mediaId": "18115396529287637",
    "permalink": "https://www.instagram.com/reel/DhpxE7cxSud/",
    "posted": "2027-01-01T12:09:06.577Z"
+  },
+  {
+   "date": "2027-01-01",
+   "sel": [
+    "no",
+    "ie"
+   ],
+   "mode": "lines",
+   "seed": 586354,
+   "video": "2027-01-01-norway-ireland-586354.mp4",
+   "winner": "no",
+   "slot": "2027-01-01T18",
+   "mediaId": "18141792769777633",
+   "permalink": "https://www.instagram.com/reel/Dhp-zBahILi/",
+   "posted": "2027-01-01T14:09:23.925Z"
   }
  ],
  "tournament": {
@@ -3149,7 +3149,7 @@
   "outro": true,
   "shuffle": false,
   "src": "all",
-  "phase": "live",
+  "phase": "done",
   "size": 8,
   "ids": [
    "se",
@@ -3175,12 +3175,12 @@
     "ie"
    ],
    [
-    null
+    "no"
    ]
   ],
   "cur": {
-   "r": 1,
-   "m": 1
+   "r": 2,
+   "m": 0
   }
  },
  "lastRefresh": null
