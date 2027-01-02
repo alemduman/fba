@@ -1,21 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-12",
-   "sel": [
-    "mx",
-    "es"
-   ],
-   "mode": "lines",
-   "seed": 374432,
-   "video": "2026-11-12-mexico-spain-374432.mp4",
-   "winner": "es",
-   "slot": "2026-11-12T20",
-   "mediaId": "18362349349216972",
-   "permalink": "https://www.instagram.com/reel/DfpcyazEoRs/",
-   "posted": "2026-11-12T16:09:00.699Z"
-  },
-  {
    "date": "2026-11-13",
    "sel": [
     "ir",
@@ -3143,6 +3128,22 @@
    "mediaId": "17998186752089536",
    "permalink": "https://www.instagram.com/reel/DhqMhuuQvNl/",
    "posted": "2027-01-01T16:08:51.102Z"
+  },
+  {
+   "date": "2027-01-02",
+   "sel": [
+    "ch",
+    "cn",
+    "pl"
+   ],
+   "mode": "lines",
+   "seed": 832177,
+   "video": "2027-01-02-switzerland-china-poland-832177.mp4",
+   "winner": "ch",
+   "slot": "2027-01-02T12",
+   "mediaId": "17975908305233186",
+   "permalink": "https://www.instagram.com/reel/Dhr6XYNzIiV/",
+   "posted": "2027-01-02T08:09:14.696Z"
   }
  ],
  "tournament": {
